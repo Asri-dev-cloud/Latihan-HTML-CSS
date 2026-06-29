@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan CSS Background</title>
+    <link rel="stylesheet" href="style latihan 5 .css">
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header class="main-header">
+        <h1>Latihan CSS Background</h1>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main>
+
+        <!-- SECTION 1: HERO IMAGE & OPACITY -->
+        <section class="hero-section section-one">
+            <div class="hero-content content-one">
+                <h2>1. Background Image & Opacity</h2>
+                <p>Section ini menggunakan gambar sebagai background.</p>
+                <p>Kontainer ini menggunakan <code class="code-highlight">opacity: 0.85</code>, sehingga teks dan
+                    background kontainer ini menjadi sedikit transparan terhadap gambar utama di belakangnya.</p>
+
+                <!-- Box Kode CSS Section 1 -->
+                <div class="css-box box-one">
+                    <p>CSS: <span class="css-code">background-image: url(2.png);</span></p>
+                    <p>CSS: <span class="css-code">opacity: 0.85;</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: COLOR, REPEAT, & SIZE -->
+        <section class="hero-section section-two">
+            <div class="hero-content content-two">
+                <h2>2. Color, Repeat, & Size</h2>
+                <p>Section ini menggabungkan <code class="code-highlight">background-color</code> biru dengan gambar
+                    pola (pattern) transparan.</p>
+                <p>Pola tersebut diatur agar mengulang ke seluruh arah (<code class="code-highlight">repeat</code>)
+                    dengan ukuran asli (<code class="code-highlight">size: auto</code>).</p>
+
+                <!-- Kotak Ilustrasi Gambar / Pola -->
+                <div class="image-box"></div>
+
+                <p>Kotak di atas mendemonstrasikan <code class="code-highlight">background-size: contain</code> di dalam
+                    kontainer yang memiliki warna background berbeda.</p>
+
+                <!-- Box Kode CSS Section 2 -->
+                <div class="css-box box-two">
+                    <p>CSS: <span class="css-code">background-color: #3498db;</span></p>
+                    <p>CSS: <span class="css-code">background-repeat: repeat;</span></p>
+                    <p>CSS: <span class="css-code">background-size: auto | contain | cover;</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: BACKGROUND POSITION -->
+        <section class="hero-section section-three">
+            <div class="hero-content content-three">
+                <h2>3. Background Position</h2>
+                <p>Di sini, kita menggunakan gambar abstrak yang ukurannya diset manual (800px) dan <code
+                        class="code-highlight">no-repeat</code>.</p>
+                <p>Gambar tersebut diposisikan secara spesifik di <strong>Kanan Bawah</strong> section ini.</p>
+
+                <!-- Box Kode CSS Section 3 -->
+                <div class="css-box box-three">
+                    <p>CSS: <span class="css-code">background-position: right bottom;</span></p>
+                    <p>CSS: <span class="css-code">background-repeat: no-repeat;</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: BACKGROUND ATTACHMENT  -->
+        <section class="hero-section section-four">
+            <div class="hero-content content-four">
+                <h2>4. Background Attachment (Fixed)</h2>
+                <p>Ini adalah efek favorit banyak desainer: <strong>**Parallax**</strong>.</p>
+                <p>Coba scroll halaman ini naik dan turun. Anda akan melihat bahwa gambar background di section ini diam
+                    (fixed) di tempatnya, sementara konten teks di atasnya bergerak melewati gambar.</p>
+
+                <!-- Box Kode CSS Section 4 -->
+                <div class="css-box box-four">
+                    <p>CSS: <span class="css-code">background-attachment: fixed;</span></p>
+                    <p>CSS: <span class="css-code">background-size: cover;</span> (Wajib agar menutup layar)</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>&copy; BBPVP Bandung</footer>
+</body>
+
+</html>

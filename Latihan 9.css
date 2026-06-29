@@ -1,0 +1,145 @@
+/* Reset & Styling Dasar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    /* Menyusun kotak secara vertikal ke bawah */
+    align-items: center;
+    /* Memposisikan kotak di tengah-tengah halaman */
+    gap: 30px;
+    /* Memberikan jarak antar kotak 1 dan kotak 2 */
+}
+
+/* Wadah Utama berbentuk Kartu Putih */
+.main-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 800px;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Judul Utama dengan Garis Kuning di Kiri */
+.title {
+    color: #0d47a1;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-left: 4px solid #ffd54f;
+    padding-left: 10px;
+}
+
+/* Elemen Sticky */
+.sticky-box {
+    position: -webkit-sticky;
+    /* Dukungan Safari */
+    position: sticky;
+    top: 10px;
+    background-color: #fffde7;
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #5d4037;
+    margin-bottom: 20px;
+    z-index: 10;
+}
+
+/* Deskripsi Teks */
+.description {
+    color: #333333;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Wadah Abu-abu (Relative) */
+.parent-box {
+    position: relative;
+    border: 1px dashed #b0bec5;
+    border-radius: 4px;
+    min-height: 250px;
+    padding: 20px;
+    background-color: #fafafa;
+}
+
+.parent-label {
+    color: #555555;
+    font-size: 0.95rem;
+}
+
+/* Kotak Merah di Pojok Kanan Bawah (Absolute) */
+.absolute-box {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background-color: #ff4d4f;
+    color: #ffffff;
+    padding: 10px 18px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 8px rgba(255, 77, 79, 0.3);
+}
+
+/* Highlight Code */
+code {
+    background-color: #fff0f5;
+    color: #d63384;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+
+/* ================= CODING UNTUK SECTION 2: CSS DISPLAY ================= */
+
+/* Jarak antar kelompok contoh */
+.example-group {
+    margin-bottom: 25px;
+}
+
+/* Gaya dasar teks di dalam kotak biru */
+.block-box,
+.inline-box,
+.flex-box {
+    background-color: #02458a;
+    color: #ffffff;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* 1. Aturan untuk Block (Memenuhi Lebar) */
+.block-box {
+    display: block;
+    padding: 15px 0;
+    width: 100%;
+}
+
+/* 2. Aturan untuk Inline-Block (Bersebelahan) */
+.inline-box {
+    display: inline-block;
+    width: 80px;
+    padding: 15px 0;
+    margin-right: 10px;
+}
+
+/* 3. Aturan untuk Flex (Wadah Abu-abu & Fleksibel) */
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    /* Membagi elemen secara rata berjarak */
+    background-color: #f1f3f7;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.flex-box {
+    width: 80px;
+    padding: 15px 0;
+}

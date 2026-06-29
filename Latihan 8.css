@@ -1,0 +1,96 @@
+/* Mengatur latar belakang halaman */
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Kotak Putih Utama (Card) */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 950px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Judul Tabel */
+h2 {
+    color: #0056b3;
+    text-align: center;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 25px;
+}
+
+/* Pengaturan Dasar Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+/* Header Tabel (Baris Biru) */
+th {
+    background-color: #004d99;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+    padding: 14px 16px;
+}
+
+/* Isi Sel Tabel */
+td {
+    padding: 14px 16px;
+    color: #444444;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* Mengatur lebar kolom nomor */
+th:first-child,
+td:first-child {
+    width: 50px;
+}
+
+/* Baris Selang-Seling (Zebra Striping) */
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* EFEK HOVER SAAT KURSOR MENYENTUH BARIS */
+tbody tr:hover {
+    background-color: #fdf5e6 !important;
+    /* Warna krem lembut */
+    cursor: pointer;
+}
+
+/* Badge Status Lulus (Hijau) */
+.status-lulus {
+    color: #1e7e34;
+    font-weight: bold;
+    background-color: #d4edda;
+    padding: 4px 12px;
+    border-radius: 50px; 
+    display: inline-block;
+}
+
+/* Badge Status Proses (Oranye) */
+.status-proses {
+    color: #b95c00;
+    font-weight: bold;
+    background-color: #ffe8cc;
+    padding: 4px 12px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+@media(max-width :576px) {
+    table { font-size: 0.8rem;}
+    th, td { padding: 10px 5px;}
+}

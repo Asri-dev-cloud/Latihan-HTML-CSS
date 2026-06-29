@@ -1,0 +1,132 @@
+/* --- Global Styles --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f8fa;
+    color: #333;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* --- Card Section Layout --- */
+.card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #2b5bc7;
+    font-size: 1.1rem;
+    border-bottom: 2px solid #2b5bc7;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+}
+
+.card p {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+/* --- Section 1: Alignment --- */
+.align-left { text-align: left; }
+.align-right { text-align: right; }
+.align-center { text-align: center; }
+
+.box-justify {
+    border: 1px dashed #ccc;
+    padding: 12px;
+    max-width: 250px;
+    margin-top: 15px;
+}
+.align-justify { text-align: justify; }
+
+/* --- Section 2: Decoration --- */
+.decor-wavy {
+    text-decoration: underline red wavy;
+}
+.decor-overline-through {
+    text-decoration: overline line-through dashed;
+}
+.decor-none {
+    text-decoration: none;
+}
+
+/* --- Section 3: Transform & Spacing --- */
+.trans-capitalize { text-transform: capitalize; }
+.trans-uppercase { text-transform: uppercase; }
+
+.box-spacing {
+    border: 1px dashed #ccc;
+    padding: 16px;
+    margin-top: 15px;
+}
+.text-spacing {
+    text-indent: 50px;
+    letter-spacing: 4px;
+    line-height: 2.2;
+}
+
+/* --- Section 4: White Space & Shadow --- */
+.box-nowrap {
+    border: 1px dashed #ccc;
+    overflow-x: auto;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+.ws-nowrap {
+    white-space: nowrap;
+    overflow-x: auto;
+}
+
+.box-pre {
+    border: 1px dashed #ccc;
+    padding: 12px;
+    margin-bottom: 16px;
+}
+.ws-pre {
+    white-space: pre;
+}
+
+.text-shadow-red {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #111;
+    text-shadow: 2px 2px 4px rgba(255, 0, 0, 0.6);
+}
+
+/* --- Section 5: Font Mastery --- */
+.font-family-mono { font-family: 'Lucida Console', Monaco, monospace; }
+.font-style-italic { font-style: italic; }
+.font-style-oblique { font-style: oblique; }
+.font-weight-100 { font-weight: 100; }
+.font-weight-900 { font-weight: 900; }
+.font-weight-bolder { font-weight: bolder; }
+.font-size-normal { font-size: normal; }
+.font-size-rem { font-size: 1.5rem; }
+.font-size-percent { font-size: 150%; }
+.font-size-xxlarge { font-size: xx-large; }
+
+.font-shorthand {
+    font: italic small-caps bold 1rem sans-serif;
+    text-transform: uppercase;
+}

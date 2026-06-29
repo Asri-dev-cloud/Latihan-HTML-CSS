@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+</head>
+
+<body>
+
+    <!-- Judul Form -->
+    <h1>Form Pendaftaran Pelatihan IT</h1>
+    <h3>BBPVP Bandung</h3>
+
+    <form action="">
+
+        <!-- Group 1: Data Diri Peserta -->
+        <fieldset>
+            <legend>Data Diri Peserta</legend>
+            <br>
+
+            <label for="nama">Nama Lengkap:</label><br>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Masukkan email"><br><br>
+
+            <label for="hp">Nomor HP:</label><br>
+            <input type="text" id="hp" name="hp" placeholder="08xxxxxxxxxx"><br><br>
+
+            <label>Jenis Kelamin:</label><br>
+            <input type="radio" id="laki" name="gender" value="Laki-laki">
+            <label for="laki">Laki-laki</label>
+            <input type="radio" id="perempuan" name="gender" value="Perempuan">
+            <label for="perempuan">Perempuan</label><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Group 2: Program Pelatihan -->
+        <fieldset>
+            <legend>Program Pelatihan</legend>
+            <br>
+
+            <label for="program">Pilih Program:</label><br>
+            <select id="program" name="program">
+                <option value="web">Web Programming</option>
+                <option value="ai">AI</option>
+                <option value="peracikan kopi">Peracikan kopi</option>
+
+            </select><br><br>
+
+            <label>Metode Belajar:</label><br>
+            <input type="checkbox" id="online" name="metode" value="Online">
+            <label for="online">Online</label>
+            <input type="checkbox" id="offline" name="metode" value="Offline">
+            <label for="offline">Offline</label><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Group 3: Informasi Tambahan -->
+        <fieldset>
+            <legend>Informasi Tambahan</legend>
+            <br>
+
+            <label for="alamat">Alamat:</label><br>
+            <textarea id="alamat" name="alamat" rows="4" cols="40"></textarea><br><br>
+
+            <label for="cv">Upload CV:</label><br>
+            <input type="file" id="cv" name="cv"><br><br>
+        </fieldset>
+
+        <br>
+
+        <!-- Persetujuan -->
+        <input type="checkbox" id="setuju" name="setuju">
+        <label for="setuju">Saya menyetujui data yang diisi adalah benar</label><br><br>
+
+        <!-- Tombol Aksi -->
+        <input type="submit" value="Daftar">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>

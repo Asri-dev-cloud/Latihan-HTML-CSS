@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position & Display Demo</title>
+    <link rel="stylesheet" href="Latihan 9.css">
+</head>
+
+<body>
+
+    <!-- KOTAK 1: CSS POSITION -->
+    <section class="main-card">
+        <!-- Judul Utama -->
+        <h1 class="title">1. CSS Position</h1>
+
+        <!-- Kotak Pesan Sticky -->
+        <div class="sticky-box">
+            Sifat <code>sticky</code> : Saya akan menempel di atas saat Anda scroll.
+        </div>
+
+        <!-- Deskripsi Teks -->
+        <p class="description">
+            Kotak merah di bawah menggunakan <code>position: absolute</code> terhadap kotak abu-abu yang
+            <code>position: relative</code>.
+        </p>
+
+        <!-- Area Demo (Relative Parent) -->
+        <div class="parent-box">
+            <span class="parent-label">Parent (Relative)</span>
+
+            <!-- Kotak Merah (Absolute Child) -->
+            <div class="absolute-box">
+                Absolute: Pojok Kanan Bawah
+            </div>
+        </div>
+    </section>
+
+
+    <!-- KOTAK 2: CSS DISPLAY -->
+    <section class="main-card">
+        <!-- Judul Kedua -->
+        <h1 class="title">2. CSS Display</h1>
+
+        <!-- Contoh Display Block -->
+        <div class="example-group">
+            <p class="description">Contoh <code>display: block</code> (memenuhi lebar):</p>
+            <div class="block-box">Block 1</div>
+        </div>
+
+        <!-- Contoh Display Inline-Block -->
+        <div class="example-group">
+            <p class="description">Contoh <code>display: inline-block</code> (bersebelahan):</p>
+            <div class="inline-box">Box 1</div>
+            <div class="inline-box">Box 2</div>
+        </div>
+
+        <!-- Contoh Display Flex -->
+        <div class="example-group">
+            <p class="description">Contoh <code>display: flex</code> (modern & fleksibel):</p>
+            <div class="flex-container">
+                <div class="flex-box">Flex 1</div>
+                <div class="flex-box">Flex 2</div>
+                <div class="flex-box">Flex 3</div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

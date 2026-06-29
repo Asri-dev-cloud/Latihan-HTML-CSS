@@ -1,0 +1,206 @@
+/* ==========================================================================
+   1. RESET & GENERAL STYLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* STYLING HEADER (Hanya teks judul di atas) */
+.main-header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.main-header h1 {
+    font-size: 28px;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+/* SHU / GLOBAL HERO SECTION */
+.hero-section {
+    min-height: calc(100vh - 73px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+/* GLOBAL HERO CONTENT */
+.hero-content {
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 800px;
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Highlight merah muda pada teks kalimat */
+.code-highlight {
+    background-color: #fbcdd7;
+    color: #d63031;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+/* GLOBAL CSS CODE BOX */
+.css-box {
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 4px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 1rem;
+}
+
+.css-box p {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* Warna pink terang untuk teks kode program */
+.css-code {
+    color: #e84393;
+    font-weight: bold;
+}
+
+
+/* ==========================================================================
+   2. SECTION 1 SPECIFIC STYLES
+   ========================================================================== */
+.hero-section.section-one {
+    background-image: url('2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content.content-one {
+    background-color: rgba(0, 0, 0, 0.85);
+    opacity: 0.85;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.css-box.box-one {
+    background-color: #ffffff;
+    color: #333333;
+    border-left: 4px solid #3498db;
+}
+
+
+/* ==========================================================================
+   3. SECTION 2 SPECIFIC STYLES
+   ========================================================================== */
+.hero-section.section-two {
+    background-color: #3498db;
+}
+
+.hero-content.content-two {
+    background-color: #ffffff;
+    opacity: 1;
+    color: #333333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.content-two h2 {
+    color: #0b3c7c;
+}
+
+/* Kotak Ilustrasi Gambar di Tengah Section 2 */
+.image-box {
+    width: 100%;
+    max-width: 400px;
+    height: 220px;
+    margin: 20px auto;
+    background-image: url('2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.css-box.box-two {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-left: 4px solid #3498db;
+}
+
+
+/* ==========================================================================
+   4. SECTION 3 SPECIFIC STYLES
+   ========================================================================== */
+.hero-section.section-three {
+    background-color: #ffffff;
+    background-image: url('5.png');
+    background-size: 800px;
+    background-repeat: no-repeat;
+    background-position: right bottom;
+}
+
+.hero-content.content-three {
+    background-color: #ffffff;
+    opacity: 1;
+    color: #333333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.content-three h2 {
+    color: #0b3c7c;
+}
+
+/* Garis aksen vertikal kiri berwarna biru gelap di Section 3 */
+.css-box.box-three {
+    background-color: #fcfcfc;
+    border: 1px solid #ededed;
+    border-left: 5px solid #004488;
+}
+/* ==========================================================================
+   5. SECTION 4 SPECIFIC STYLES
+   ========================================================================== */
+.hero-section.section-four {
+    background-image: url('6.png'); /* Menggunakan gambar bumi 6.png */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Efek Parallax/Kunci Gambar */
+}
+
+.hero-content.content-four {
+    background-color: rgba(0, 0, 0, 0.75); /* Kontainer gelap transparan */
+    opacity: 0.85;
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.css-box.box-four {
+    background-color: #ffffff;
+    color: #333333;
+    border-left: 5px solid #004488; /* Aksen garis biru vertikal */
+}
+
+footer{
+    background-color:   #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
